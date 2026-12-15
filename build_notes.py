@@ -1,4 +1,4 @@
-with open("release.csv") as f:
+with open("releases.csv") as f:
     rows: [line.strip().split(",") for line in f if line.strip()][1:]
 
 lines = ["# Release Notes Summary\n"]
