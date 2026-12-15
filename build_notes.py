@@ -1,5 +1,5 @@
 with open("releases.csv") as f:
-    rows: [line.strip().split(",") for line in f if line.strip()][1:]
+    rows = [line.strip().split(",") for line in f if line.strip()][1:]
 
 lines = ["# Release Notes Summary\n"]
 for ver, status, note in rows:
