@@ -5,7 +5,7 @@ lines = ["# Release Notes Summary\n"]
 for ver, status, note in rows:
     lines.append(f"- **{ver}** ({status}): {note}\n")
 
-with open("RELEASE_SUMMARY.MD", "w") as out:
+with open("RELEASE_SUMMARY.md", "w") as out:
     out.writelines(lines)
 
 print("Generated RELEASE_SUMMARY.md for", len(rows), "releases")
