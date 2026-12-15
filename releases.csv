@@ -1,0 +1,4 @@
+version,status,highlight
+v1.0.0,shipped,Initial release pipeline
+v1.1.0,shipped,Added CSV changelog parser
+v1.2.0,ready,Automated artifact packaging
