@@ -1,0 +1,16 @@
+name: Build Release Notes Artifact
+
+on: [push, workflow_dispatch]
+
+jobs:
+  package-notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate release summary
+        run: python3 build_notes.py
+      - name: Upload RELEASE_SUMMARY.md artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-summary-docs
+          path: RELEASE_SUMMARY.md
